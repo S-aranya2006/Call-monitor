@@ -1,0 +1,4 @@
+Django>=4.2
+# Add cors headers for frontend dev
+django-cors-headers>=4.0
+certifi>=2024.2.2

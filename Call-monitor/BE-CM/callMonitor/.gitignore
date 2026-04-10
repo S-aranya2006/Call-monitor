@@ -1,0 +1,21 @@
+# Python / Django
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+db.sqlite3
+*.log
+
+# Environment files — NEVER commit these
+.env
+.env.local
+.env.production
+*.env
+
+# Static collected files
+staticfiles/
+
+# Virtual environment
+venv/
+env/
+.venv/

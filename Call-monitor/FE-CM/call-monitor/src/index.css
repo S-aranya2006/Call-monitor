@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  /* ── Brand Colors ── */
+  --primary: #652b32;
+  /* deep burgundy */
+  --primary-hover: #7d3540;
+  /* lighter burgundy */
+  --primary-light: #f7e8ea;
+  /* blush tint for backgrounds */
+  --primary-dark: #4a1e24;
+  /* darkest burgundy */
+
+  /* ── Secondary ── */
+  --secondary: #8a5a5e;
+  --secondary-hover: #652b32;
+
+  /* ── Semantic ── */
+  --success: #10b981;
+  --warning: #f59e0b;
+  --error: #ef4444;
+
+  /* ── Backgrounds ── */
+  --bg-main: #faf3e0;
+  /* warm cream */
+  --bg-card: #fffdf7;
+  /* slightly lighter cream */
+  --bg-glass: rgba(255, 249, 240, 0.8);
+
+  /* ── Text ── */
+  --text-main: #652b32;
+  --text-muted: #8a5a5e;
+  --text-light: #b08086;
+
+  /* ── Borders ── */
+  --border: #e8d5c4;
+  --border-focus: #652b32;
+
+  /* ── Shadows ── */
+  --shadow-sm: 0 1px 2px 0 rgb(101 43 50 / 0.07);
+  --shadow-md: 0 4px 6px -1px rgb(101 43 50 / 0.1), 0 2px 4px -2px rgb(101 43 50 / 0.07);
+  --shadow-lg: 0 10px 15px -3px rgb(101 43 50 / 0.1), 0 4px 6px -4px rgb(101 43 50 / 0.07);
+  --shadow-xl: 0 20px 25px -5px rgb(101 43 50 / 0.12), 0 8px 10px -6px rgb(101 43 50 / 0.08);
+
+  /* ── Radii ── */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  /* --radius-xl: 1rem; */
+
+  --transition-base: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+}
+
+.app-root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+  transition: var(--transition-base);
+}
+
+input,
+select,
+textarea {
+  font-family: inherit;
+  color: inherit;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-main);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-light);
+}
